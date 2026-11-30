@@ -16,8 +16,7 @@ author_profile: true
 
 ## Current work
 
-I am working on a model-categorical generalization of the Dold–Kan correspondence
-for crossed simplicial groups.
+Having completed my PhD, I am currently exploring new research directions and seeking problems that inspire me, particularly in areas related to my interests in category theory, homological algebra, and their interactions with other fields of mathematics.
 
 
 
